@@ -1,5 +1,5 @@
 // A small worker so the app can be installed and still opens when the network drops.
-const CACHE = 'afs-company-v4';
+const CACHE = 'afs-company-v5';
 
 self.addEventListener('install', (event) => {
     event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(['./', './index.html'])).then(() => self.skipWaiting()));
